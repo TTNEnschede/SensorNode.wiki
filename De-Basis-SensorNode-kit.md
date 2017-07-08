@@ -1,4 +1,4 @@
-* Onderdelen
+* [[Onderdelen|Onderdelen]]
 * Assembleren
 * Configureren
 * Communiceren
