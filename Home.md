@@ -5,4 +5,4 @@ In opvolgende MeetUp sessies, 14 juni en 5 juli 2017, is aan de hand van deze Se
 
 Zo zijn in en om Enschede in eerste instantie een dertigtal van deze Basis SensorNodes actief.
 
-[[Aan de slag|]]
+[[Aan de slag|De-Basis-Sensornode-kit]]
