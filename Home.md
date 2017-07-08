@@ -3,4 +3,6 @@ De Basis SensorNode is een [Arduino Pro Mini](https://www.arduino.cc/en/Main/Ard
 De sensornode is vanuit een kit, inclusief een sensor voor €15,00, tijdens een [MeetUp](https://www.meetup.com/nl-NL/The-Things-Network-Enschede/) bijeenkomst van [The Things Network Enschede](https://www.thethingsnetwork.org/community/enschede/) community op 21 mei 2017 gebouwd.
 In opvolgende MeetUp sessies, 14 juni en 5 juli 2017, is aan de hand van deze SensorNode de communicatie en gegevensuitwisseling behandeld.
 
-Zo zijn in en om Enschede in eerste instantie een dertigtal van deze Basis SensorNodes actief 
+Zo zijn in en om Enschede in eerste instantie een dertigtal van deze Basis SensorNodes actief.
+
+[[Aan de slag|]]
